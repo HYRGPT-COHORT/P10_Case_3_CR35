@@ -1,0 +1,93 @@
+.assignee-issue-detail {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+  border: 1px solid #e1e4e8;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.assignee-issue-detail__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.assignee-issue-detail__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #24292e;
+}
+
+.assignee-issue-detail__badges {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.assignee-issue-detail__badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.assignee-issue-detail__section {
+  margin-bottom: 1.5rem;
+}
+
+.assignee-issue-detail__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #586069;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.assignee-issue-detail__description {
+  line-height: 1.6;
+  color: #24292e;
+  word-wrap: break-word;
+}
+
+.assignee-issue-detail__meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  border-top: 1px solid #e1e4e8;
+  padding-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.assignee-issue-detail__meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.assignee-issue-detail__meta-label {
+  font-size: 0.85rem;
+  color: #586069;
+  font-weight: 600;
+}
+
+.assignee-issue-detail__meta-value {
+  color: #24292e;
+}
+
+.assignee-issue-detail__status-section {
+  border-top: 1px solid #e1e4e8;
+  padding-top: 1.5rem;
+}
+
+.assignee-issue-detail__status-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #586069;
+  margin-bottom: 0.75rem;
+}

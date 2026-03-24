@@ -1,0 +1,23 @@
+.app-header {
+  background-color: #fff;
+  border-bottom: 1px solid #dee2e6;
+  padding: 0.5rem 1rem;
+}
+
+.app-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.app-header__search {
+  flex-grow: 1;
+  max-width: 560px;
+}
+
+.app-header__title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  white-space: nowrap;
+}

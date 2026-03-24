@@ -1,0 +1,122 @@
+.project-dashboard__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.project-dashboard__title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.project-dashboard__create-btn {
+  padding: 0.5rem 1.25rem;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.project-dashboard__create-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.project-dashboard__filter-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: nowrap;
+  margin-bottom: 2rem;
+  align-items: flex-end;
+  overflow-x: auto;
+}
+
+.project-dashboard__filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.project-dashboard__filter-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.project-dashboard__project-info {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #1f2937;
+  white-space: nowrap;
+  align-self: flex-end;
+  margin-bottom: 0.25rem;
+}
+
+.project-dashboard__info-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.project-dashboard__info-item strong {
+  font-weight: 600;
+}
+
+.project-dashboard__info-item:not(:last-child)::after {
+  content: '|';
+  margin-left: 0.4rem;
+  color: #d0d7de;
+}
+
+.project-dashboard__filter-select {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #fff;
+  cursor: pointer;
+  min-width: 150px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.project-dashboard__filter-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Legacy tab styles - kept for backward compatibility */
+.project-dashboard__tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.project-dashboard__tab {
+  padding: 0.5rem 1rem;
+  background-color: #f3f4f6;
+  color: #24292e;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.project-dashboard__tab--active {
+  background-color: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}

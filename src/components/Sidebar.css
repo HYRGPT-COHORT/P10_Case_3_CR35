@@ -1,0 +1,137 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-right: 1px solid #e5e7eb;
+  padding: 1rem;
+  width: 280px;
+  min-height: 100vh;
+  gap: 1rem;
+}
+
+.sidebar__profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sidebar__avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #d0d7de;
+}
+
+.sidebar__user-info {
+  min-width: 0;
+}
+
+.sidebar__user-name {
+  margin: 0;
+  font-size: 1rem;
+  color: #24292e;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar__user-email {
+  margin: 0.2rem 0 0;
+  color: #57606a;
+  font-size: 0.85rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar__stats {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.sidebar__stat-card {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.7rem 0.8rem;
+}
+
+.sidebar__stat-label {
+  color: #57606a;
+  font-size: 0.8rem;
+}
+
+.sidebar__stat-value {
+  display: block;
+  color: #24292e;
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-item {
+  border: 1px solid #d0d7de;
+  background-color: #fff;
+  color: #24292e;
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-item:hover,
+.nav-item:focus {
+  background-color: #f6f8fa;
+  border-color: #d0d7de;
+  color: #24292e;
+}
+
+.nav-item.active {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.sidebar__footer {
+  margin-top: auto;
+}
+.logout-btn {
+  width: 100%;
+  border: 1px solid #d0d7de;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  color: #24292e;
+}
+
+.logout-btn:hover,
+.logout-btn:focus {
+  background-color: #f6f8fa;
+  border-color: #d0d7de;
+  color: #24292e;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+}
